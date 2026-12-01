@@ -1,0 +1,3 @@
+#include <stdio.h>
+typedef struct{char nome[60];float peso,calorias;}Dieta;
+int main(void){Dieta d[5];float total=0;int i,ma=0;for(i=0;i<5;i++){printf("Alimento: ");scanf(" %59[^\n]",d[i].nome);printf("Peso (g) e calorias: ");scanf("%f%f",&d[i].peso,&d[i].calorias);total+=d[i].calorias;if(d[i].calorias>d[ma].calorias)ma=i;}for(i=0;i<5;i++)printf("%s - %.1fg - %.1f calorias\n",d[i].nome,d[i].peso,d[i].calorias);printf("Total: %.2f calorias\nMais calorico: %s\n",total,d[ma].nome);return 0;}

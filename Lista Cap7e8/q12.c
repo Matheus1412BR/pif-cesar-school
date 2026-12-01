@@ -1,0 +1,4 @@
+#include <stdio.h>
+void mostra(char t[3][3]){int i,j;for(i=0;i<3;i++){for(j=0;j<3;j++)printf(" %c %s",t[i][j],j<2?"|":"");printf("\n");if(i<2)printf("---+---+---\n");}}
+int venceu(char t[3][3],char c){int i;for(i=0;i<3;i++)if((t[i][0]==c&&t[i][1]==c&&t[i][2]==c)||(t[0][i]==c&&t[1][i]==c&&t[2][i]==c))return 1;return (t[0][0]==c&&t[1][1]==c&&t[2][2]==c)||(t[0][2]==c&&t[1][1]==c&&t[2][0]==c);}
+int main(void){char t[3][3]={{' ',' ',' '},{' ',' ',' '},{' ',' ',' '}},c='X';int n=0,l,k;while(n<9){mostra(t);printf("Jogador %c - linha e coluna (0-2): ",c);scanf("%d%d",&l,&k);if(l<0||l>2||k<0||k>2||t[l][k]!=' '){printf("Jogada invalida\n");continue;}t[l][k]=c;n++;if(venceu(t,c)){mostra(t);printf("%c venceu!\n",c);return 0;}c=c=='X'?'O':'X';}mostra(t);printf("Empate!\n");return 0;}

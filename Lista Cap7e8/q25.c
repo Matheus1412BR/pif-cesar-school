@@ -1,0 +1,3 @@
+#include <stdio.h>
+enum Mes{Jan=1,Fev,Mar,Abr,Mai,Jun,Jul,Ago,Set,Out,Nov,Dez};
+int main(void){int dmes[12]={31,28,31,30,31,30,31,31,30,31,30,31},m,i;printf("Mes (1 a 12): ");scanf("%d",&m);switch(m){case Jan:puts("Janeiro");break;case Fev:puts("Fevereiro");break;case Mar:puts("Marco");break;case Abr:puts("Abril");break;case Mai:puts("Maio");break;case Jun:puts("Junho");break;case Jul:puts("Julho");break;case Ago:puts("Agosto");break;case Set:puts("Setembro");break;case Out:puts("Outubro");break;case Nov:puts("Novembro");break;case Dez:puts("Dezembro");break;default:puts("Mes invalido");}for(i=0;i<12;i++)printf("Mes %d: %d dias\n",i+1,dmes[i]);return 0;}

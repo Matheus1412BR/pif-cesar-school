@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(void){int dmes[12]={31,28,31,30,31,30,31,31,30,31,30,31},d,m,p=0,i;printf("Dia e mes: ");scanf("%d%d",&d,&m);if(m<1||m>12||d<1||d>dmes[m-1]){printf("Data invalida\n");return 1;}for(i=0;i<m-1;i++)p+=dmes[i];p+=d-1;printf("Dias passados: %d\nDias que faltam: %d\n",p,364-p);return 0;}

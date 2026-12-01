@@ -1,0 +1,2 @@
+#include <stdio.h>
+int main(void){int o[3][2][4],b,a,p,total=0;for(b=0;b<3;b++)for(a=0;a<2;a++)for(p=0;p<4;p++){printf("Moradores bloco %d andar %d apto %d: ",b+1,a+1,p+1);scanf("%d",&o[b][a][p]);if(o[b][a][p]<0)return 1;}for(b=0;b<3;b++){int s=0;for(a=0;a<2;a++)for(p=0;p<4;p++)s+=o[b][a][p];printf("Bloco %d: %d moradores\n",b+1,s);total+=s;}printf("Total geral: %d\n",total);return 0;}

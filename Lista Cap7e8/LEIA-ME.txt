@@ -1,0 +1,4 @@
+Lista de Exercicios PIF - Capitulos 7 e 8
+Contem q01.c ate q28.c, um arquivo por questao.
+Compile cada arquivo separadamente, por exemplo: gcc q01.c -o q01
+Observacao: quando o enunciado cita gets(), foi usada fgets() por seguranca.

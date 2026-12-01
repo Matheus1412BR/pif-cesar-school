@@ -1,0 +1,4 @@
+#include <stdio.h>
+typedef struct{int hora,minuto;}Hora;typedef struct{char placa[20];Hora entrada,saida;}Veiculo;
+int permanencia(Hora a,Hora b){int x=a.hora*60+a.minuto,y=b.hora*60+b.minuto;if(y<x)y+=1440;return y-x;}
+int main(void){Veiculo v;int m,h;printf("Placa: ");scanf("%19s",v.placa);printf("Entrada hora minuto: ");scanf("%d%d",&v.entrada.hora,&v.entrada.minuto);printf("Saida hora minuto: ");scanf("%d%d",&v.saida.hora,&v.saida.minuto);if(v.entrada.hora<0||v.entrada.hora>23||v.saida.hora<0||v.saida.hora>23||v.entrada.minuto<0||v.entrada.minuto>59||v.saida.minuto<0||v.saida.minuto>59)return 1;m=permanencia(v.entrada,v.saida);if(m<=0)return 1;h=(m+59)/60;printf("Permanencia: %d minutos\nValor: R$ %.2f\n",m,h*5.0);return 0;}

@@ -1,0 +1,4 @@
+#include <stdio.h>
+typedef struct{int horas,minutos,segundos;}Tempo;
+Tempo somaTempo(Tempo a,Tempo b){Tempo r;int s=a.segundos+b.segundos;r.segundos=s%60;int m=a.minutos+b.minutos+s/60;r.minutos=m%60;r.horas=a.horas+b.horas+m/60;return r;}
+int main(void){Tempo a,b,r;printf("Tempo 1 (h m s): ");scanf("%d%d%d",&a.horas,&a.minutos,&a.segundos);printf("Tempo 2 (h m s): ");scanf("%d%d%d",&b.horas,&b.minutos,&b.segundos);if(a.horas<0||b.horas<0||a.minutos<0||a.minutos>59||b.minutos<0||b.minutos>59||a.segundos<0||a.segundos>59||b.segundos<0||b.segundos>59)return 1;r=somaTempo(a,b);printf("%02d:%02d:%02d\n",r.horas,r.minutos,r.segundos);return 0;}
